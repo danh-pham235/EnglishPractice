@@ -1,0 +1,102 @@
+{
+  "ma": "goi-mau",
+  "tieuDe": "Gói mẫu để xem cấu trúc",
+  "moTa": "File ngắn cho thấy đủ năm loại phần. Hãy copy rồi sửa, đừng đưa file này cho học sinh học.",
+  "lop": "9",
+  "hocKy": "Học kỳ I",
+  "namHoc": "2026–2027",
+  "sach": "Global Success",
+  "phan": [
+    {
+      "ma": "ghi-nho",
+      "tenNgan": "Ghi nhớ",
+      "tieuDe": "Một điểm ngữ pháp",
+      "loai": "ghi-chu",
+      "the": [
+        {
+          "tieuDe": "Wish + quá khứ đơn",
+          "congThuc": "S + wish(es) + S + V2/ed. Be → were.",
+          "giaiThich": "Dùng để ước một việc trái với hiện tại. I wish I had more time nghĩa là bây giờ tôi không có nhiều thời gian.",
+          "meo": "Không viết wish + hiện tại đơn cho kiểu ước này."
+        }
+      ]
+    },
+    {
+      "ma": "cau-hoi",
+      "tenNgan": "Câu hỏi",
+      "tieuDe": "Một câu trắc nghiệm",
+      "loai": "trac-nghiem",
+      "meo": ["Mỗi câu chỉ có một đáp án. Số trong \"dung\" bắt đầu từ 0."],
+      "nhom": [
+        {
+          "tieuDe": "Ngữ pháp",
+          "huongDan": "Choose the best option.",
+          "cau": [
+            {
+              "ma": "mau-1",
+              "de": "I wish I ___ less homework tonight.",
+              "dapAn": ["have", "had", "will have", "having"],
+              "dung": 1,
+              "giaiThich": "Wish + quá khứ đơn: had."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ma": "cau-viet",
+      "tenNgan": "Viết câu",
+      "tieuDe": "Một câu viết lại",
+      "loai": "viet-cau",
+      "dang": [
+        {
+          "tieuDe": "Viết lại",
+          "kieu": "viet-lai",
+          "cau": [
+            {
+              "ma": "mau-viet-1",
+              "de": "I can't play the guitar.",
+              "dapAn": ["I wish I could play the guitar."],
+              "giaiThich": "Ước trái với hiện tại: wish + could."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ma": "cau-noi",
+      "tenNgan": "Nói",
+      "tieuDe": "Một câu nói",
+      "loai": "noi",
+      "chuDe": [
+        {
+          "tieuDe": "Community",
+          "goiY": "Trả lời bằng thông tin của bạn.",
+          "cau": [
+            {
+              "hoi": "Who helps people in your community?",
+              "mau": "The nurse at our clinic helps people. She visits older neighbours after school hours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ma": "doan-van",
+      "tenNgan": "Đoạn văn",
+      "tieuDe": "Một đề viết",
+      "loai": "viet-doan",
+      "toiThieu": 40,
+      "toiDa": 80,
+      "chuDe": [
+        {
+          "tieuDe": "Unit 1",
+          "de": ["Write about a helpful person in your community."],
+          "goiY": "Nêu người đó là ai và họ giúp gì.",
+          "baiMauChoDe": 0,
+          "baiMau": "Ms Hoa is the nurse in our commune. She knows the families on our street and visits older people who live alone. Last month she showed my class how to clean a small cut. I cannot do her job yet, but I can look after a neighbour's child for one hour. That is a good start."
+        }
+      ]
+    }
+  ]
+}

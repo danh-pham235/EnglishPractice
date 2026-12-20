@@ -1,0 +1,807 @@
+{
+  "ma": "anh9-hk1",
+  "tieuDe": "Ôn tập học kỳ I – Tiếng Anh 9",
+  "moTa": "Global Success, Unit 1–6. Xem lại 10 điểm ngữ pháp, rồi làm trắc nghiệm, đọc, viết và nói. Bài soạn riêng cho phiếu ôn, không chép từ sách giáo khoa.",
+  "lop": "9",
+  "hocKy": "Học kỳ I",
+  "namHoc": "2026–2027",
+  "sach": "Global Success",
+  "phan": [
+    {
+      "ma": "ngu-phap",
+      "tenNgan": "Ngữ pháp",
+      "tieuDe": "10 điểm ngữ pháp Unit 1–6",
+      "loai": "ghi-chu",
+      "the": [
+        {
+          "tieuDe": "1. Từ để hỏi + to V",
+          "congThuc": "what / where / how / when / which + to V",
+          "giaiThich": "Dùng sau know, wonder, ask, decide, show, tell khi chưa chắc phải làm gì. I don't know what to buy. Can you show me how to wrap the hat? Why không đứng trước to V. Muốn hỏi lý do thì viết cả mệnh đề: I don't know why she left.",
+          "meo": "Thấy know / wonder / show + từ để hỏi, kiểm tra xem sau đó có to V hay không."
+        },
+        {
+          "tieuDe": "2. Cụm động từ",
+          "congThuc": "động từ + tiểu từ: look after, look up, set up, pass down, cut down on, give up, get off",
+          "giaiThich": "Cụm động từ có nghĩa riêng, không phải nghĩa cộng từng chữ. Look after là chăm sóc. Look up là tra. Set up là dựng lên hoặc thành lập. Pass down là truyền lại. Cut down on là bớt. Give up là bỏ. Get off là xuống xe.",
+          "meo": "Học cả cụm như một từ mới. Đừng dịch look và after riêng rồi ghép."
+        },
+        {
+          "tieuDe": "3. So sánh kép",
+          "congThuc": "The + so sánh hơn + S + V, the + so sánh hơn + S + V",
+          "giaiThich": "Hai vế cùng tăng hoặc cùng giảm. The more crowded the street is, the harder it is to cross. Tính từ ngắn vẫn thêm -er: The busier our week is, the less time we sit together. Cả hai vế đều có The.",
+          "meo": "Đề có The ở đầu câu và một dấu phẩy ở giữa thì nghĩ đến so sánh kép."
+        },
+        {
+          "tieuDe": "4. Should và điều kiện loại 1",
+          "congThuc": "You should / shouldn't + V. If + hiện tại đơn, S + can / may / might / must / should + V",
+          "giaiThich": "Should + động từ nguyên mẫu để khuyên. Teens should sleep eight hours. Trong điều kiện có thật, mệnh đề if dùng hiện tại đơn, không dùng will. If you skip breakfast, you may not focus. Mệnh đề chính dùng may, can, might, must hoặc should thay cho will khi muốn nói khả năng hoặc lời khuyên.",
+          "meo": "May not, cannot, should not đi thẳng với động từ, không thêm to."
+        },
+        {
+          "tieuDe": "5. Câu tường thuật",
+          "congThuc": "S + said (that) + mệnh đề đã lùi thì. Told phải có tân ngữ.",
+          "giaiThich": "Tường thuật câu nói: lùi thì, đổi đại từ và từ chỉ thời gian. She said, I am tired today. → She said (that) she was tired that day. Tomorrow thành the next day. Yesterday thành the day before. Said không cần người nghe. Told cần người nghe: She told me that she was tired.",
+          "meo": "Trong đáp án trắc nghiệm, ưu tiên câu đã lùi thì đủ, trừ khi đề ghi là lời nói vẫn còn đúng ngay lúc tường thuật."
+        },
+        {
+          "tieuDe": "6. Quá khứ tiếp diễn",
+          "congThuc": "S + was / were + V-ing",
+          "giaiThich": "Diễn tả việc đang xảy ra tại một lúc trong quá khứ. At 9 p.m. last night, we were cooking. Cũng dùng khi một việc đang dở thì việc khác cắt ngang: He was explaining the step when the bus arrived. I, he, she, it đi với was. You, we, they đi với were.",
+          "meo": "At + giờ + yesterday, hoặc while, thường cần was / were + V-ing."
+        },
+        {
+          "tieuDe": "7. Wish + quá khứ đơn",
+          "congThuc": "S + wish(es) + S + V2/ed. Be → were với mọi chủ ngữ.",
+          "giaiThich": "Ước một việc trái với hiện tại. I wish I had more free time nghĩa là bây giờ tôi không có nhiều thời gian. I wish I were calmer nghĩa là tôi chưa đủ bình tĩnh. Không viết wish + hiện tại đơn cho ước này. Wish to V là muốn làm gì, khác hẳn.",
+          "meo": "Viết were cho I, he, she, it trong câu ước của sách giáo khoa."
+        },
+        {
+          "tieuDe": "8. Hiện tại hoàn thành",
+          "congThuc": "S + have / has + V3. Have you ever + V3?",
+          "giaiThich": "Nói kinh nghiệm, không nêu thời điểm. I have never tried this craft. She has lived here since 2016. Dấu hiệu: ever, never, already, yet, just, since, for. Không dùng yesterday, last year, in 2016 một mình với thì này. Since đi với mốc thời gian. For đi với khoảng thời gian.",
+          "meo": "Thấy ever hoặc never trong câu hỏi thì nghĩ Have / Has + chủ ngữ + V3."
+        },
+        {
+          "tieuDe": "9. Động từ + V-ing",
+          "congThuc": "enjoy, mind, avoid, finish, keep, suggest, practise, prefer + V-ing",
+          "giaiThich": "Những động từ này nhận V-ing làm tân ngữ. My grandfather enjoys listening to folk songs. She suggested visiting again. He kept practising. Prefer cũng đi với V-ing khi nói thích làm gì: They prefer texting.",
+          "meo": "Suggest không đi với to V. Viết suggest doing hoặc suggest that we should do."
+        },
+        {
+          "tieuDe": "10. Động từ + to V",
+          "congThuc": "want, decide, hope, plan, agree, refuse, learn, promise + to V",
+          "giaiThich": "Những động từ này nhận to V. They decided to set up a small library. I hope to record her song. She promised to call. Đừng nhầm với nhóm V-ing ở điểm 9. Mỗi động từ thuộc một nhóm, học theo nhóm cho đỡ lẫn.",
+          "meo": "Decide, hope, plan, promise gần như luôn đi với to V ở chương trình lớp 9."
+        }
+      ]
+    },
+    {
+      "ma": "trac-nghiem",
+      "tenNgan": "Trắc nghiệm",
+      "tieuDe": "Trọng âm, phát âm, biển báo, ngữ pháp và hội thoại",
+      "loai": "trac-nghiem",
+      "meo": [
+        "Đọc hết các lựa chọn trước khi tô. Mỗi câu chỉ có một đáp án.",
+        "Trọng âm: đếm âm tiết, rồi tìm âm đọc mạnh hơn.",
+        "Phát âm: so âm chính, không so cách viết.",
+        "Ngữ pháp: gạch dấu hiệu như wish, since, if, said, The... the...."
+      ],
+      "nhom": [
+        {
+          "tieuDe": "Trọng âm",
+          "huongDan": "Choose the word whose main stress is different from that of the others.",
+          "cau": [
+            {
+              "ma": "trong-am-1",
+              "dapAn": ["community", "traditional", "environment", "understand"],
+              "dung": 3,
+              "giaiThich": "Understand nhấn âm 3: un-der-STAND. Ba từ kia nhấn âm 2: com-MU-ni-ty, tra-DI-tion-al, en-VI-ron-ment."
+            },
+            {
+              "ma": "trong-am-2",
+              "dapAn": ["city", "local", "advice", "helper"],
+              "dung": 2,
+              "giaiThich": "Advice nhấn âm 2: ad-VICE. City, local và helper đều nhấn âm 1."
+            },
+            {
+              "ma": "trong-am-3",
+              "dapAn": ["experience", "remember", "exciting", "holiday"],
+              "dung": 3,
+              "giaiThich": "Holiday nhấn âm 1: HOL-i-day. Experience, remember và exciting nhấn âm 2."
+            },
+            {
+              "ma": "trong-am-4",
+              "dapAn": ["healthy", "lifestyle", "teenager", "preserve"],
+              "dung": 3,
+              "giaiThich": "Preserve nhấn âm 2: pre-SERVE. Healthy, lifestyle (LIFE-style) và teenager (TEEN-ager) nhấn âm 1."
+            },
+            {
+              "ma": "trong-am-5",
+              "dapAn": ["historic", "delicious", "family", "amazing"],
+              "dung": 2,
+              "giaiThich": "Family nhấn âm 1: FAM-i-ly. Historic, delicious và amazing nhấn âm 2."
+            },
+            {
+              "ma": "trong-am-6",
+              "dapAn": ["paragraph", "however", "together", "important"],
+              "dung": 0,
+              "giaiThich": "Paragraph nhấn âm 1: PAR-a-graph. However, together và important nhấn âm 2."
+            }
+          ]
+        },
+        {
+          "tieuDe": "Phát âm",
+          "huongDan": "Choose the word whose underlined sound is different. Compare the main vowel, or the ending you were taught for -ed.",
+          "cau": [
+            {
+              "ma": "phat-am-1",
+              "de": "Âm /æ/ và /ɑː/",
+              "dapAn": ["craft", "hat", "past", "map"],
+              "dung": 2,
+              "giaiThich": "Past có /ɑː/. Craft, hat và map có /æ/."
+            },
+            {
+              "ma": "phat-am-2",
+              "de": "Âm /e/ và /eɪ/",
+              "dapAn": ["bread", "head", "great", "health"],
+              "dung": 2,
+              "giaiThich": "Great có /eɪ/. Bread, head và health có /e/."
+            },
+            {
+              "ma": "phat-am-3",
+              "de": "Âm /aʊ/ và /əʊ/",
+              "dapAn": ["town", "know", "down", "crowd"],
+              "dung": 1,
+              "giaiThich": "Know có /əʊ/. Town, down và crowd có /aʊ/."
+            },
+            {
+              "ma": "phat-am-4",
+              "de": "Âm /ɪə/ và /eə/",
+              "dapAn": ["hear", "wear", "pear", "share"],
+              "dung": 0,
+              "giaiThich": "Hear có /ɪə/. Wear, pear và share có /eə/."
+            },
+            {
+              "ma": "phat-am-5",
+              "de": "Đuôi -ed",
+              "dapAn": ["visited", "needed", "watched", "decided"],
+              "dung": 2,
+              "giaiThich": "Watched đọc /t/. Visited, needed và decided đọc /ɪd/ vì trước -ed là âm /t/ hoặc /d/."
+            },
+            {
+              "ma": "phat-am-6",
+              "de": "Âm /h/",
+              "dapAn": ["hour", "home", "healthy", "habit"],
+              "dung": 0,
+              "giaiThich": "Hour không đọc /h/ ở đầu. Home, healthy và habit đều có /h/."
+            },
+            {
+              "ma": "phat-am-7",
+              "de": "Âm /fl/ và /fr/",
+              "dapAn": ["fruit", "friend", "fly", "from"],
+              "dung": 2,
+              "giaiThich": "Fly bắt đầu bằng /fl/. Fruit, friend và from bắt đầu bằng /fr/."
+            }
+          ]
+        },
+        {
+          "tieuDe": "Biển báo",
+          "huongDan": "What does the sign say? Choose the sentence with the same meaning.",
+          "cau": [
+            {
+              "ma": "bien-1",
+              "bien": "KEEP OFF THE GRASS",
+              "dapAn": [
+                "You must not walk on the grass.",
+                "You should water the grass every day.",
+                "You can play football here.",
+                "You must cut the grass now."
+              ],
+              "dung": 0,
+              "giaiThich": "Keep off nghĩa là tránh xa, không bước lên. Biển này cấm đi lên cỏ."
+            },
+            {
+              "ma": "bien-2",
+              "bien": "PLEASE KEEP QUIET",
+              "dapAn": [
+                "You should speak more loudly.",
+                "You should not make noise.",
+                "You must leave the room now.",
+                "You can play music here."
+              ],
+              "dung": 1,
+              "giaiThich": "Keep quiet nghĩa là giữ yên lặng, không gây ồn."
+            }
+          ]
+        },
+        {
+          "tieuDe": "Ngữ pháp",
+          "huongDan": "Choose the best option to complete each sentence.",
+          "cau": [
+            {
+              "ma": "ngu-phap-1",
+              "de": "Lan doesn't know ___ at the craft stall.",
+              "dapAn": ["what to ask", "what asking", "what ask", "why to ask"],
+              "dung": 0,
+              "giaiThich": "Know + what + to V. Why không đứng trước to V."
+            },
+            {
+              "ma": "ngu-phap-2",
+              "de": "Could you look ___ my little brother while I talk to the artisan?",
+              "dapAn": ["for", "after", "up", "forward"],
+              "dung": 1,
+              "giaiThich": "Look after là chăm sóc. Look for là tìm. Look up là tra."
+            },
+            {
+              "ma": "ngu-phap-3",
+              "de": "The ___ the streets are, the ___ it is to ride a bike.",
+              "dapAn": [
+                "more crowded / harder",
+                "most crowded / harder",
+                "more crowded / hardest",
+                "crowded / hard"
+              ],
+              "dung": 0,
+              "giaiThich": "So sánh kép dùng dạng so sánh hơn ở cả hai vế: The more crowded..., the harder...."
+            },
+            {
+              "ma": "ngu-phap-4",
+              "de": "If teens skip breakfast, they ___ focus in the first lesson.",
+              "dapAn": ["must not to", "may not", "may not to", "don't may"],
+              "dung": 1,
+              "giaiThich": "May not + động từ nguyên mẫu, không có to. Mệnh đề if chia hiện tại đơn."
+            },
+            {
+              "ma": "ngu-phap-5",
+              "de": "Nam said that he ___ very stressed the day before.",
+              "dong": ["Nam said, \"I felt very stressed yesterday.\""],
+              "dapAn": ["feels", "felt", "had felt", "is feeling"],
+              "dung": 2,
+              "giaiThich": "Lùi thì: felt trở thành had felt. Yesterday đổi thành the day before, đề đã đổi sẵn."
+            },
+            {
+              "ma": "ngu-phap-6",
+              "de": "At 9 p.m. last night, my family ___ a film about life in the past.",
+              "dapAn": ["watched", "was watching", "has watched", "watches"],
+              "dung": 1,
+              "giaiThich": "At 9 p.m. last night chỉ một lúc trong quá khứ, việc đang diễn ra: was watching."
+            },
+            {
+              "ma": "ngu-phap-7",
+              "de": "I wish I ___ more free time to visit my grandparents.",
+              "dapAn": ["have", "had", "will have", "having"],
+              "dung": 1,
+              "giaiThich": "Wish + quá khứ đơn. Sự thật là tôi không có nhiều thời gian rảnh."
+            },
+            {
+              "ma": "ngu-phap-8",
+              "de": "___ you ever ___ a night bus in Viet Nam?",
+              "dapAn": ["Did / take", "Have / took", "Have / taken", "Do / take"],
+              "dung": 2,
+              "giaiThich": "Ever hỏi kinh nghiệm: Have you ever + V3. Taken là phân từ của take."
+            },
+            {
+              "ma": "ngu-phap-9",
+              "de": "My cousin enjoys ___ traditional music at weekends.",
+              "dapAn": ["listen", "to listen", "listening", "listened"],
+              "dung": 2,
+              "giaiThich": "Enjoy + V-ing."
+            },
+            {
+              "ma": "ngu-phap-10",
+              "de": "They decided ___ a small library for the community.",
+              "dapAn": ["set up", "setting up", "to set up", "to setting up"],
+              "dung": 2,
+              "giaiThich": "Decide + to V. Set up là cụm động từ, vẫn giữ nguyên sau to."
+            }
+          ]
+        },
+        {
+          "tieuDe": "Hội thoại",
+          "huongDan": "Complete the conversation. There is ONE extra sentence.",
+          "dien": {
+            "kho": [
+              "You should go to bed earlier.",
+              "I have never felt this tired.",
+              "What about cutting down on screen time?",
+              "I wish I had more time to exercise.",
+              "The more you sleep, the better you feel."
+            ],
+            "thoai": [
+              "Minh: You look sleepy today.",
+              "Lan: {1} I stayed up to finish a project.",
+              "Minh: {2}",
+              "Lan: I know. {3}",
+              "Minh: {4} A game can wait until the weekend."
+            ]
+          },
+          "cau": [
+            {
+              "ma": "hoi-thoai-1",
+              "de": "Chỗ trống (1)",
+              "dapAn": [
+                "You should go to bed earlier.",
+                "I have never felt this tired.",
+                "What about cutting down on screen time?",
+                "I wish I had more time to exercise.",
+                "The more you sleep, the better you feel."
+              ],
+              "dung": 1,
+              "giaiThich": "Lan đang kể trạng thái của mình: I have never felt this tired. Câu thừa của cả bài là E, The more you sleep..."
+            },
+            {
+              "ma": "hoi-thoai-2",
+              "de": "Chỗ trống (2)",
+              "dapAn": [
+                "You should go to bed earlier.",
+                "I have never felt this tired.",
+                "What about cutting down on screen time?",
+                "I wish I had more time to exercise.",
+                "The more you sleep, the better you feel."
+              ],
+              "dung": 0,
+              "giaiThich": "Minh khuyên Lan: You should go to bed earlier. Lan đáp lại bằng I know."
+            },
+            {
+              "ma": "hoi-thoai-3",
+              "de": "Chỗ trống (3)",
+              "dapAn": [
+                "You should go to bed earlier.",
+                "I have never felt this tired.",
+                "What about cutting down on screen time?",
+                "I wish I had more time to exercise.",
+                "The more you sleep, the better you feel."
+              ],
+              "dung": 3,
+              "giaiThich": "Sau I know, Lan nói thêm điều mình ước: I wish I had more time to exercise."
+            },
+            {
+              "ma": "hoi-thoai-4",
+              "de": "Chỗ trống (4)",
+              "dapAn": [
+                "You should go to bed earlier.",
+                "I have never felt this tired.",
+                "What about cutting down on screen time?",
+                "I wish I had more time to exercise.",
+                "The more you sleep, the better you feel."
+              ],
+              "dung": 2,
+              "giaiThich": "Câu sau nói game có thể đợi, nên chỗ trống là What about cutting down on screen time?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ma": "doc-hieu",
+      "tenNgan": "Đọc hiểu",
+      "tieuDe": "Đọc hiểu",
+      "loai": "trac-nghiem",
+      "meo": [
+        "Đọc câu hỏi trước, rồi tìm đúng đoạn chứa từ khóa.",
+        "Không cần hiểu mọi từ. Dừng ở câu chứa đáp án.",
+        "Từ chỉ người như them, he, she thường thay cho danh từ vừa nêu."
+      ],
+      "nhom": [
+        {
+          "tieuDe": "Bài 1. The hat workshop",
+          "huongDan": "Read the passage and choose the best answer.",
+          "baiDoc": {
+            "tieuDe": "The hat workshop",
+            "nguon": "Bài đọc soạn riêng cho phiếu ôn.",
+            "doan": [
+              "Last Sunday, our class visited Mr Tam, a conical-hat maker in my commune. His workshop is small, but neighbours can tell you how to find it. Mr Tam does not know what to charge tourists, so he asks his daughter to speak to them. She told us that her father had made hats since he was sixteen. We watched him smooth a bamboo frame while he was explaining each step. He said, \"If you keep the frame wet, the leaves will not break.\" I have never tried the work myself. I wish I could stay longer, but the bus left at four. Before we got on, he suggested visiting again in the dry season."
+            ]
+          },
+          "cau": [
+            {
+              "ma": "doc-1-1",
+              "de": "What is the passage mainly about?",
+              "dapAn": [
+                "A class visit to a hat maker",
+                "How to sell hats on the Internet",
+                "A famous market in the city",
+                "Why every student should wear a hat"
+              ],
+              "dung": 0,
+              "giaiThich": "Cả bài kể một buổi lớp đến xưởng làm nón của ông Tam."
+            },
+            {
+              "ma": "doc-1-2",
+              "de": "The word \"them\" in \"speak to them\" refers to ___.",
+              "dapAn": ["neighbours", "tourists", "bamboo frames", "buses"],
+              "dung": 1,
+              "giaiThich": "Them thay cho tourists ở ngay câu trước: what to charge tourists."
+            },
+            {
+              "ma": "doc-1-3",
+              "de": "Why does Mr Tam ask his daughter to speak to tourists?",
+              "dapAn": [
+                "He is busy cooking.",
+                "He does not know what to charge them.",
+                "She makes better hats than he does.",
+                "The tourists only speak French."
+              ],
+              "dung": 1,
+              "giaiThich": "Đúng câu trong bài: Mr Tam does not know what to charge tourists, so he asks his daughter to speak to them."
+            },
+            {
+              "ma": "doc-1-4",
+              "de": "Which sentence is true about Mr Tam?",
+              "dapAn": [
+                "He started making hats when he was sixteen.",
+                "His workshop is hard for neighbours to find.",
+                "He has never made a bamboo frame.",
+                "He asked the class to stay until night."
+              ],
+              "dung": 0,
+              "giaiThich": "Con gái ông nói cha làm nón từ năm mười sáu tuổi: had made hats since he was sixteen."
+            },
+            {
+              "ma": "doc-1-5",
+              "de": "What did Mr Tam suggest?",
+              "dapAn": [
+                "Visiting again in the dry season",
+                "Buying a bus ticket at four",
+                "Keeping the hats in the rain",
+                "Charging tourists more money"
+              ],
+              "dung": 0,
+              "giaiThich": "Câu cuối: he suggested visiting again in the dry season."
+            }
+          ]
+        },
+        {
+          "tieuDe": "Bài 2. A story after tea",
+          "huongDan": "Read the passage and choose the best answer.",
+          "baiDoc": {
+            "tieuDe": "A story after tea",
+            "nguon": "Bài đọc soạn riêng cho phiếu ôn.",
+            "doan": [
+              "My grandfather often talks about his school days. He used to walk three kilometres every morning, and he wishes the road were safer for children now. \"At that time we were sharing one textbook,\" he told me. Life has changed. He has lived in the same house since 1978, but the kitchen is new, and my cousins prefer watching videos to listening to his stories. He still enjoys telling us about the floods. The busier our week is, the less time we sit with him. Last night, while he was boiling water for tea, I decided to record one story on my phone. I do not want to forget it."
+            ]
+          },
+          "cau": [
+            {
+              "ma": "doc-2-1",
+              "de": "As a student, grandfather used to ___.",
+              "dapAn": [
+                "walk a long way to school",
+                "drive a car to school",
+                "record stories on a phone",
+                "watch videos with his cousins"
+              ],
+              "dung": 0,
+              "giaiThich": "He used to walk three kilometres every morning."
+            },
+            {
+              "ma": "doc-2-2",
+              "de": "\"We were sharing one textbook\" means that in the past they ___.",
+              "dapAn": [
+                "had just bought new books",
+                "used one book together",
+                "did not go to school",
+                "preferred videos to books"
+              ],
+              "dung": 1,
+              "giaiThich": "Share one textbook nghĩa là cùng dùng chung một quyển."
+            },
+            {
+              "ma": "doc-2-3",
+              "de": "He has lived in the same house ___.",
+              "dapAn": ["in 1978", "since 1978", "for 1978", "ago 1978"],
+              "dung": 1,
+              "giaiThich": "Since đi với mốc 1978. Bài viết đúng câu He has lived in the same house since 1978."
+            },
+            {
+              "ma": "doc-2-4",
+              "de": "Why did the writer record a story?",
+              "dapAn": [
+                "The teacher gave that homework.",
+                "The writer does not want to forget it.",
+                "Grandfather cannot talk any more.",
+                "The phone was a new gift."
+              ],
+              "dung": 1,
+              "giaiThich": "Câu cuối: I do not want to forget it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ma": "viet-cau",
+      "tenNgan": "Viết câu",
+      "tieuDe": "Dạng từ, viết lại câu và sắp xếp từ",
+      "loai": "viet-cau",
+      "meo": [
+        "Dạng từ: xem chỗ trống cần danh từ, tính từ, trạng từ hay phân từ.",
+        "Viết lại: giữ nghĩa, đổi đúng cấu trúc được nhắc trong câu hỏi.",
+        "Sắp xếp: viết hoa chữ đầu câu và chấm ở cuối. Dấu câu không làm sai đáp án."
+      ],
+      "dang": [
+        {
+          "tieuDe": "Dạng từ",
+          "kieu": "dang-tu",
+          "cau": [
+            {
+              "ma": "dang-tu-1",
+              "de": "This village is famous for the ___ of silk.",
+              "goiY": "produce",
+              "dapAn": ["production"],
+              "giaiThich": "Sau the cần danh từ: production."
+            },
+            {
+              "ma": "dang-tu-2",
+              "de": "Living near a busy market is ___ for light sleepers.",
+              "goiY": "stress",
+              "dapAn": ["stressful"],
+              "giaiThich": "Sau is, trước for, cần tính từ: stressful."
+            },
+            {
+              "ma": "dang-tu-3",
+              "de": "She answered the examiner ___.",
+              "goiY": "confident",
+              "dapAn": ["confidently"],
+              "giaiThich": "Bổ nghĩa cho động từ answered nên dùng trạng từ: confidently."
+            },
+            {
+              "ma": "dang-tu-4",
+              "de": "Have you ___ a traditional dish this month?",
+              "goiY": "cook",
+              "dapAn": ["cooked"],
+              "giaiThich": "Have you + V3: cooked."
+            },
+            {
+              "ma": "dang-tu-5",
+              "de": "He kept ___ even when the task was hard.",
+              "goiY": "practise",
+              "dapAn": ["practising", "practicing"],
+              "giaiThich": "Keep + V-ing. Sách dùng practising. Practicing cũng được chấp nhận."
+            },
+            {
+              "ma": "dang-tu-6",
+              "de": "It is ___ to throw plastic into the river.",
+              "goiY": "harm",
+              "dapAn": ["harmful"],
+              "giaiThich": "It is + tính từ + to V: harmful."
+            }
+          ]
+        },
+        {
+          "tieuDe": "Viết lại câu",
+          "kieu": "viet-lai",
+          "cau": [
+            {
+              "ma": "viet-lai-1",
+              "de": "I don't know the way to the museum.",
+              "dapAn": [
+                "I don't know how to get to the museum.",
+                "I do not know how to get to the museum."
+              ],
+              "giaiThich": "Không biết cách đi: know how to get to."
+            },
+            {
+              "ma": "viet-lai-2",
+              "de": "The city is noisy, so people feel more tired. Viết lại bằng so sánh kép.",
+              "dapAn": [
+                "The noisier the city is, the more tired people feel.",
+                "The noisier the city is, the more tired people are."
+              ],
+              "giaiThich": "The + so sánh hơn ở cả hai vế."
+            },
+            {
+              "ma": "viet-lai-3",
+              "de": "Mai said, \"I will join the club tomorrow.\"",
+              "dapAn": [
+                "Mai said that she would join the club the next day.",
+                "Mai said she would join the club the next day."
+              ],
+              "giaiThich": "Will lùi thành would. Tomorrow thành the next day. I thành she."
+            },
+            {
+              "ma": "viet-lai-4",
+              "de": "I can't play the monochord.",
+              "dapAn": [
+                "I wish I could play the monochord.",
+                "I wish I were able to play the monochord."
+              ],
+              "giaiThich": "Ước trái với hiện tại: wish + could / were."
+            },
+            {
+              "ma": "viet-lai-5",
+              "de": "I started living here in 2016, and I still live here.",
+              "dapAn": [
+                "I have lived here since 2016.",
+                "I have been living here since 2016."
+              ],
+              "giaiThich": "Việc bắt đầu trong quá khứ và còn tiếp diễn: have lived since + mốc."
+            },
+            {
+              "ma": "viet-lai-6",
+              "de": "Nam said, \"Let's practise speaking after school.\"",
+              "dapAn": [
+                "Nam suggested practising speaking after school.",
+                "Nam suggested practicing speaking after school.",
+                "Nam suggested that we should practise speaking after school.",
+                "Nam suggested that we should practice speaking after school."
+              ],
+              "giaiThich": "Let's... tường thuật bằng suggest + V-ing, hoặc suggest that we should + V."
+            }
+          ]
+        },
+        {
+          "tieuDe": "Sắp xếp từ thành câu",
+          "kieu": "sap-xep",
+          "cau": [
+            {
+              "ma": "sap-xep-1",
+              "de": "how / know / don't / I / to / this / pronounce / word",
+              "dapAn": [
+                "I don't know how to pronounce this word.",
+                "I do not know how to pronounce this word."
+              ],
+              "giaiThich": "Know how to pronounce. Don't hoặc do not đều đúng."
+            },
+            {
+              "ma": "sap-xep-2",
+              "de": "carefully / more / the / you / write / the / fewer / mistakes / you / make",
+              "dapAn": ["The more carefully you write, the fewer mistakes you make."],
+              "giaiThich": "So sánh kép với trạng từ carefully và tính từ fewer."
+            },
+            {
+              "ma": "sap-xep-3",
+              "de": "never / have / I / visited / a / floating / market",
+              "dapAn": ["I have never visited a floating market."],
+              "giaiThich": "Have never + V3. Never đứng sau have."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ma": "luyen-noi",
+      "tenNgan": "Luyện nói",
+      "tieuDe": "Luyện nói",
+      "loai": "noi",
+      "chuDe": [
+        {
+          "tieuDe": "Unit 1. Local community",
+          "goiY": "Nói 3 hoặc 4 câu. Đưa một chi tiết thật của chỗ bạn ở.",
+          "cau": [
+            {
+              "hoi": "Who helps people in your community, and what does this person do?",
+              "mau": "Ms Hoa, the nurse at our commune clinic, helps people in my community. She visits older neighbours and shows students how to clean a small cut."
+            },
+            {
+              "hoi": "Is there a traditional craft in your area? What do people make?",
+              "mau": "Yes. In my commune, a few families still make conical hats. They pass the skill down to their children."
+            },
+            {
+              "hoi": "What do you not know how to do yet?",
+              "mau": "I don't know how to wrap a bamboo frame. I hope someone at the workshop can show me how to start."
+            },
+            {
+              "hoi": "What could you do for a neighbour this month?",
+              "mau": "I could look after my neighbour's little boy while she is at the market. It is a small thing, but it helps."
+            }
+          ]
+        },
+        {
+          "tieuDe": "Unit 2. City life",
+          "goiY": "Nói cả điều bạn thích và một vấn đề. Đừng chỉ liệt kê từ.",
+          "cau": [
+            {
+              "hoi": "What do you like about the place where you live?",
+              "mau": "I like the library near my school because it stays open after class. I can do my homework there in a quiet room."
+            },
+            {
+              "hoi": "What is one problem in your city or town?",
+              "mau": "The main street is very noisy in the evening. There are so many motorbikes that students find it hard to cross."
+            },
+            {
+              "hoi": "What happens when the streets become more crowded?",
+              "mau": "The more crowded the streets are, the more dangerous the ride to school becomes. People also feel more tired at the end of the day."
+            },
+            {
+              "hoi": "What should your city do first?",
+              "mau": "The city should paint a safer crossing near my school. It should also plant more trees along that street."
+            }
+          ]
+        },
+        {
+          "tieuDe": "Unit 4–6. Then, now, and experiences",
+          "goiY": "Dùng used to, wish, hoặc have / has nếu câu hỏi gợi ý những thì đó.",
+          "cau": [
+            {
+              "hoi": "What did your grandparents use to do when they were students?",
+              "mau": "My grandfather used to walk three kilometres to school. He and his friends used to share one textbook."
+            },
+            {
+              "hoi": "What do you wish were still true today?",
+              "mau": "I wish children had safer roads on the way to school. I also wish my family sat together for longer in the evening."
+            },
+            {
+              "hoi": "What experience have you never forgotten?",
+              "mau": "I have never forgotten a farm trip last summer. I got lost, and a farmer showed me the way back."
+            },
+            {
+              "hoi": "What does your family enjoy doing together now?",
+              "mau": "My grandparents enjoy sitting in the yard after dinner. I enjoy listening to their stories, and I have decided to record some of them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ma": "viet-doan",
+      "tenNgan": "Viết đoạn",
+      "tieuDe": "Viết đoạn văn",
+      "loai": "viet-doan",
+      "toiThieu": 80,
+      "toiDa": 120,
+      "chuDe": [
+        {
+          "tieuDe": "Unit 1. Local community",
+          "de": [
+            "Write about a person who helps your community.",
+            "Write about a traditional product in your area."
+          ],
+          "goiY": "Nêu người đó hoặc sản phẩm là gì, họ làm việc đó ra sao, và bạn học được điều gì. Dùng một câu what / how to hoặc một cụm động từ nếu hợp.",
+          "baiMauChoDe": 0,
+          "baiMau": "Our commune has a small clinic, and the nurse there is Ms Hoa. She knows almost every family on our street. When a child has a high fever, parents call her before they go to the hospital. She also visits older people who live alone. Last month she came to our class and showed us how to clean a small cut. I wish I were as calm as she is. I cannot do her job yet, but I can look after my neighbour's little boy when she is at the market. Helping one person is a good place to start."
+        },
+        {
+          "tieuDe": "Unit 2. City life",
+          "de": [
+            "Write about what you like and dislike about living in a city or town.",
+            "Write about one city problem and a way to improve it."
+          ],
+          "goiY": "Một ý thích, một ý không thích, rồi một đề nghị. Có thể dùng so sánh kép hoặc if.",
+          "baiMauChoDe": 0,
+          "baiMau": "I like living in my city because the library stays open after school. I can take the bus there in fifteen minutes and do my homework in a quiet room. I do not like the noise in the evening, when the main street is full of motorbikes. The more cars we have, the harder it is to cross near my school. If the city paints one safer crossing, students may feel less worried. I also suggest planting trees along that street. A city can be busy and still be a good place to grow up if we look after the small things."
+        },
+        {
+          "tieuDe": "Unit 3. Healthy living for teens",
+          "de": [
+            "Write about how you can balance study, sleep and exercise.",
+            "Write about a habit you should change this month."
+          ],
+          "goiY": "Nêu một khó khăn thật, một kết quả nếu bạn không đổi, và một việc cụ thể bạn sẽ làm.",
+          "baiMauChoDe": 0,
+          "baiMau": "A well-balanced week is still difficult for me. I have football practice on Tuesday and too much homework on Thursday. If I go to sleep after midnight, I may not focus the next morning. My brother said that he had felt the same last year. He suggested turning games off at ten. I have tried that for two weeks, and I already wake up faster. I should keep a simple plan: homework first, then one hour outside. I wish this habit felt easy, but I can start with tonight."
+        },
+        {
+          "tieuDe": "Unit 4. Remembering the past",
+          "de": [
+            "Write about school life in the past, using a story from an older person.",
+            "Write about a tradition your family still keeps."
+          ],
+          "goiY": "Dùng used to hoặc wish. Thêm một chi tiết nhìn thấy được, như con đường, cái bàn, hay quyển sách.",
+          "baiMauChoDe": 0,
+          "baiMau": "My mother wishes our old classroom were still there. She used to sit on a wooden bench and share a textbook with her friend. At noon they were eating in the schoolyard when the bell rang for the afternoon class. There was no phone, so they talked all the way home. I wish I could see that school. Last Sunday she walked with me to the old gate, but the building is now a shop. She says the stories are still ours even when the rooms are gone. I want to write them down."
+        },
+        {
+          "tieuDe": "Unit 5. Our experiences",
+          "de": [
+            "Write about an experience you have never forgotten.",
+            "Write about something you have never tried but want to try."
+          ],
+          "goiY": "Dùng hiện tại hoàn thành cho kinh nghiệm. Kể một lúc cụ thể bằng quá khứ đơn.",
+          "baiMauChoDe": 0,
+          "baiMau": "I have never travelled abroad, but I have had one experience I still talk about. Last summer I joined a two-day trip to a farm outside the city. I have already told my class about the morning we fed the chickens. Have you ever been lost on a short trip? I have. I took the wrong path, and a farmer showed me the way back to the gate. I was scared, and then I was proud that I had asked for help. I have not forgotten his kindness. That trip was short, but it changed me."
+        },
+        {
+          "tieuDe": "Unit 6. Vietnamese lifestyles, then and now",
+          "de": [
+            "Write about how daily life in your family has changed.",
+            "Write about something older people enjoy that you want to learn."
+          ],
+          "goiY": "Đặt một thói quen xưa cạnh một thói quen nay. Dùng enjoy, prefer, decide hoặc hope với đúng dạng động từ.",
+          "baiMauChoDe": 0,
+          "baiMau": "My grandparents enjoy sitting in the yard after dinner. They used to share the day's news with their neighbours there. Now my cousins prefer texting, and they hate missing a new video. I decided to join my grandparents last Sunday instead of staying in my room. My grandmother wanted to teach me a song she likes. I do not mind learning it, although I sing badly. The busier family life becomes, the less we hear those songs. I hope to record a few of them this month, before I forget the tune."
+        }
+      ]
+    }
+  ]
+}
